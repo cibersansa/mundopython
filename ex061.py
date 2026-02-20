@@ -1,0 +1,5 @@
+n = ('zero', 'um', 'dois','tres','quatro','cinco')
+print(n[0:4])
+print(n[-3:])
+print(sorted(n))
+print(n.index('dois'))

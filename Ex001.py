@@ -1,0 +1,5 @@
+n1=int(input(' digite um numero: '))
+n2=input(' digite mais um numero: ')
+s=n1+int(n2)
+# print('A soma entre',n1,'e',n2, 'é {}!'.format(s))
+print(f'A soma entre {n1} e {n2} é {s}!')
